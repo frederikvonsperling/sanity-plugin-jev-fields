@@ -95,7 +95,8 @@
   "sanityPlugin": {
     "verifyPackage": {
       "srcIndex": false,
-      "scripts": false
+      "scripts": false,
+      "tsconfig": false
     }
   }
 }
