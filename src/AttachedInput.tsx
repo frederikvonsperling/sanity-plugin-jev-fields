@@ -1,6 +1,7 @@
 import {Card, Stack, Text} from '@sanity/ui'
 import {useState} from 'react'
-import {useTranslation, type FormPatch, type InputProps, type PatchEvent} from 'sanity'
+import type {FormPatch, InputProps, PatchEvent} from 'sanity'
+import {useTranslation} from 'sanity/i18n'
 
 import {
   estimateTokenCount,

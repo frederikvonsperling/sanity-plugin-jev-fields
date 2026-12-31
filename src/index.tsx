@@ -1,3 +1,4 @@
+import '@sanity/ui/styles.css'
 import {SparklesIcon} from '@sanity/icons/Sparkles'
 import {definePlugin} from 'sanity'
 

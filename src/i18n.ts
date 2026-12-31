@@ -1,4 +1,4 @@
-import {defineLocaleResourceBundle} from 'sanity'
+import {defineLocaleResourceBundle} from 'sanity/i18n'
 
 /** The plugin's translation namespace: `useTranslation(JEV_NAMESPACE)`. */
 export const JEV_NAMESPACE = 'jev' as const

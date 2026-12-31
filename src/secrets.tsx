@@ -1,6 +1,7 @@
 import {Box, Button, Card, Dialog, Flex, Stack, Text, TextInput} from '@sanity/ui'
 import {useEffect, useId, useState} from 'react'
-import {useClient, useDocumentPreviewStore, useTranslation, type SanityDocument} from 'sanity'
+import {useClient, useDocumentPreviewStore, type SanityDocument} from 'sanity'
+import {useTranslation} from 'sanity/i18n'
 
 import {isDocumentObjectValue, isString} from './content'
 import {JEV_NAMESPACE} from './i18n'
@@ -38,6 +39,8 @@ export function useStoredKey(): StoredKey {
 
   useEffect(() => {
     const subscription = documentPreviewStore
+      // `observeDocument` replaces it from Studio 7, and no 6.x release has it.
+      // oxlint-disable-next-line typescript/no-deprecated
       .unstable_observeDocument(SECRETS_DOCUMENT_ID)
       .subscribe((document) => {
         setStored({

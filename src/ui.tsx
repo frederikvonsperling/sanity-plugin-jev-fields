@@ -1,6 +1,6 @@
 import {RefreshIcon} from '@sanity/icons/Refresh'
 import {Badge, Box, Button, Card, Flex, Spinner, Stack, Text} from '@sanity/ui'
-import {useTranslation} from 'sanity'
+import {useTranslation} from 'sanity/i18n'
 import {keyframes, styled} from 'styled-components'
 
 import {JEV_NAMESPACE} from './i18n'

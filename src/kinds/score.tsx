@@ -1,5 +1,6 @@
 import {Flex, Stack, Text} from '@sanity/ui'
-import {defineField, defineType, useTranslation} from 'sanity'
+import {defineField, defineType} from 'sanity'
+import {useTranslation} from 'sanity/i18n'
 
 import {isNumber} from '../content'
 import {AnswerField} from '../context'
