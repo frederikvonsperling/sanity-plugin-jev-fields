@@ -14,7 +14,7 @@ The plugin supports all three of Jev's primitives:
 - `score`: a position on an ordered scale you define
 - `choice`: one option from a named set, with a probability for each option
 
-## Install (Requires Sanity v6)
+## Install (Requires Sanity 6.27 or later, or v7)
 
 ```sh
 npm install sanity-plugin-jev-fields

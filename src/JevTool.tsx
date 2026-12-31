@@ -1,6 +1,6 @@
 import {Badge, Box, Button, Card, Container, Flex, Heading, Stack, Text} from '@sanity/ui'
 import {useState, type ReactNode} from 'react'
-import {Translate, useTranslation} from 'sanity'
+import {Translate, useTranslation} from 'sanity/i18n'
 
 import {DEFAULT_MODEL, DEFAULT_TAGS, evaluateQuestion, resolveTransport} from './evaluate'
 import {JEV_NAMESPACE} from './i18n'
